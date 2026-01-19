@@ -1,0 +1,92 @@
+.blogpage-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.blogpage-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.blogpage-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.blogpage-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.blogpage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.blogpage-actions button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.save-btn { background-color: #f0ad4e; color: white; }
+.like-btn { background-color: #d9534f; color: white; }
+.edit-btn { background-color: #5bc0de; color: white; }
+.delete-btn { background-color: #292b2c; color: white; }
+
+.blogpage-actions button:hover {
+  opacity: 0.85;
+}
+
+.blogpage-comments {
+  margin-top: 20px;
+}
+
+.blogpage-comments h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.blogpage-comments textarea {
+  width: 100%;
+  height: 70px;
+  padding: 10px;
+  margin-bottom: 10px;
+  resize: vertical;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.blogpage-comments button {
+  display: block;
+  margin: 0 auto;
+  padding: 8px 20px;
+  background-color: #0275d8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.blogpage-comments button:hover {
+  opacity: 0.9;
+}
